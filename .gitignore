@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-electron/
+.venv/
+venv/
+venvCtrl/
+C/
++/
+__pycache__/
+*.pyc
+*.log
+.env
+exports/

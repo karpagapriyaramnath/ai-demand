@@ -1,0 +1,12 @@
+{
+  "name": "ai-demand-forecasting-workspace",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:serve": "npm --prefix frontend run serve:dist",
+    "backend:dev": "cd backend && uvicorn app.main:app --reload --host 0.0.0.0 --port 8000",
+    "backend:seed": "cd backend && python scripts\\seed_demo.py"
+  }
+}
